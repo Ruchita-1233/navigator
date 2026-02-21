@@ -7,7 +7,8 @@ const requestLogger = require('./middleware/requestLogger');
 const { sanitizeInputs } = require('./middleware/validationMiddleware');
 const { rateLimiter } = require('./middleware/rateLimiter');
 const { notFound, errorHandler } = require('./middleware/errorMiddleware');
-
+const routeRoutes = require("./routes/routes");
+const serviceRoutes = require("./routes/services");
 // Route imports
 const locationRoutes = require('./routes/locations');
 const serviceRoutes = require('./routes/services');
