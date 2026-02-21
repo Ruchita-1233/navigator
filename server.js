@@ -47,6 +47,15 @@ app.use('/api/contact', contactRoutes);
 app.use('/api/reviews', reviewRoutes);
 app.use('/api/team', teamRoutes);
 
+app.use(express.json());
+
+app.get("/", (req, res) => {
+  res.send("Accessibility Navigator Backend Running");
+});
+
+app.use("/api/routes", routeRoutes);
+app.use("/api/services", serviceRoutes);
+
 // ─── Error Handling ────────────────────────────────────────────────────────────
 app.use(notFound);
 app.use(errorHandler);
